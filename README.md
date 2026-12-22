@@ -39,6 +39,7 @@ bash run_custom_ds.sh
 
 All data used in our work is available here: https://zenodo.org/records/18763383
 
+We also evaluated our method on EndoMapper data (https://www.synapse.org/Synapse:syn26707219/wiki/615178). We used estimated camera poses from Sequence 33 (colmap cluster 1, 6 and 7) and Sequence 34 (cluster 25, 33 and 38). We evaluated using typical train-test split, i.e. every 8-th camera for testing but also tested more challenging splits where 8 subsequent frames went to training and then 4 for testing. We were aiming to better understand how well the model can generalize the training data.
 
 ## Acknowledgements:  
 We thank the authors of publicly available repositories: 
